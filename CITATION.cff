@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper it accompanies."
+title: "Three-box ocean-atmosphere model of carbon and strontium cycling in the aftermath of a snowball Earth"
+abstract: "Reimplementation of the three-box ocean-atmosphere model of Higgins & Schrag (2003), with scripts that check it against every number reported in the paper."
+type: software
+authors:
+  - family-names: Higgins
+    given-names: John A.
+    email: jahiggin@princeton.edu
+    affiliation: "Department of Geosciences, Princeton University"
+    orcid: "https://orcid.org/0000-0002-4893-4561"
+license: MIT
+repository-code: "https://github.com/higginsjaPU/higgins-schrag-2003-snowball"
+keywords:
+  - snowball Earth
+  - cap carbonate
+  - carbon isotopes
+  - carbon cycle
+  - box model
+  - strontium isotopes
+references:
+  - type: article
+    title: "Aftermath of a snowball Earth"
+    authors:
+      - family-names: Higgins
+        given-names: John A.
+      - family-names: Schrag
+        given-names: Daniel P.
+    journal: "Geochemistry, Geophysics, Geosystems"
+    volume: "4"
+    year: 2003
+    doi: "10.1029/2002GC000403"
